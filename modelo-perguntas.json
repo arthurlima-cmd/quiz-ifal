@@ -1,0 +1,14 @@
+{
+ "titulo": "Modelo de arquivo para importar perguntas",
+ "perguntas": [
+  {
+   "id": "q01",
+   "nivel": "Fácil",
+   "enunciado": "Escreva aqui o enunciado da pergunta.",
+   "alternativas": ["Alternativa A", "Alternativa B", "Alternativa C", "Alternativa D", "Alternativa E"],
+   "correta": 2,
+   "justificativa": "Explique por que a alternativa C está correta (aparece no telão).",
+   "fonte": "Aula 01, slide 5"
+  }
+ ]
+}
