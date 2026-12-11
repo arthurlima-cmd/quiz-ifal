@@ -18,7 +18,7 @@ export const firebaseConfig = {
 export const PROFESSOR_EMAILS = ["arthur.lima@ufape.edu.br"];
 
 // 3) Limite de estudantes por partida
-export const MAX_JOGADORES = 40;
+export const MAX_JOGADORES = 100;
 
 // 4) Identidade da instituição
 export const INST = {

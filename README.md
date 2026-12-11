@@ -1,6 +1,6 @@
 # Quiz IFAL — Desenvolvimento de Sistemas
 
-Quiz ao vivo, estilo Kahoot, para o Curso Técnico em Desenvolvimento de Sistemas do IFAL Campus Marechal Deodoro (até 40 estudantes por partida).
+Quiz ao vivo, estilo Kahoot, para o Curso Técnico em Desenvolvimento de Sistemas do IFAL Campus Marechal Deodoro (até 100 estudantes por partida).
 
 - Site publicado pelo GitHub Pages a partir da pasta `docs/`.
 - Banco de dados e login: projeto Firebase próprio, separado do quiz da ETEADC. Os dados do projeto ficam em `docs/config.js` e as regras de segurança em `firestore.rules`.
